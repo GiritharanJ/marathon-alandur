@@ -1,1627 +1,949 @@
 <!doctype html>
-<html lang="ta">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>Sponsor - போதை விழிப்புணர்வு மாரத்தான் 2026</title>
+<title>Become a Sponsor - Anti-Drug Awareness Marathon 2026 | போதை விழிப்புணர்வு மாரத்தான்</title>
 
 <meta name="description"
-content="போதை விழிப்புணர்வு மாரத்தான் 2026 - Sponsor ஆகுங்கள். Support the awareness marathon at Guindy, Chennai.">
+content="Partner with the Anti-Drug Awareness Marathon 2026 by Chennai Marathon Friends - 26 December 2026, Guindy, Chennai. Put your brand in front of runners, families and youth while backing a cause that matters. போதை விழிப்புணர்வு மாரத்தான் 2026 - ஸ்பான்சர் ஆகுங்கள்.">
+<meta name="theme-color" content="#0b2a6b">
+<meta property="og:title" content="Become a Sponsor - Anti-Drug Awareness Marathon 2026">
+<meta property="og:description" content="Title, Gold, Silver and category partnerships available. 26 Dec 2026, Guindy, Chennai.">
+<meta property="og:image" content="img/logo-512.png">
 
-<link href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 
 <style>
-
-/* =========================
-   PAGE VARIABLES
-========================= */
-
 :root{
-  --green:#0a2107;
-  --green2:#123d0d;
-  --lime:#2df213;
-  --yellow:#f3ff0a;
-  --white:#ffffff;
-  --muted:#667085;
-  --border:#e6e9ee;
-  --bg:#f5f7f3;
-  --card:#ffffff;
-  --danger:#c62828;
+  --navy:#0b2a6b;
+  --navy-deep:#071a44;
+  --blue:#1b5fc1;
+  --red:#d7161f;
+  --yellow:#ffe600;
+  --green:#1d8a3a;
+  --purple:#6a2c91;
+  --pink:#d6249f;
+  --orange:#f2711c;
+  --teal:#0f9d9a;
+  --gold1:#fff1b8;
+  --gold2:#f5c542;
+  --gold3:#b8860b;
+  --ink:#141c2b;
+  --muted:#5b6578;
+  --line:#e3e8f0;
+  --bg:#f4f7fc;
+  --rainbow:linear-gradient(90deg,var(--red),var(--orange),var(--yellow),var(--green),var(--blue),var(--purple),var(--pink));
 }
 
-/* =========================
-   RESET
-========================= */
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
   margin:0;
-  font-family:"Anek Tamil",sans-serif;
+  font-family:"Poppins","Anek Tamil",system-ui,sans-serif;
   background:var(--bg);
-  color:#142018;
+  color:var(--ink);
+  line-height:1.55;
 }
+[lang="ta"]{font-family:"Anek Tamil","Poppins",sans-serif}
+img{max-width:100%;display:block}
+button,input,textarea{font-family:inherit}
+a{color:inherit}
 
-button,
-input,
-textarea{
-  font-family:inherit;
-}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
 
-/* =========================
-   HERO
-========================= */
-
-.sponsor-hero{
+/* ============ HERO ============ */
+.hero{
   position:relative;
   overflow:hidden;
+  color:#fff;
   background:
-    radial-gradient(circle at 90% 10%,rgba(45,242,19,.18),transparent 30%),
-    radial-gradient(circle at 10% 90%,rgba(243,255,10,.10),transparent 30%),
-    linear-gradient(135deg,#071705,#0a2107 55%,#123d0d);
-  color:white;
-  padding:42px 20px 58px;
+    radial-gradient(60% 70% at 85% 10%,rgba(214,36,159,.35),transparent 60%),
+    radial-gradient(50% 60% at 10% 90%,rgba(29,138,58,.35),transparent 60%),
+    radial-gradient(70% 80% at 50% 0%,#1f5fd6 0%,var(--navy) 55%,var(--navy-deep) 100%);
+  padding:46px 0 64px;
 }
-
-.sponsor-hero::before{
-  content:"";
-  position:absolute;
-  width:420px;
-  height:420px;
-  border:1px solid rgba(255,255,255,.08);
-  border-radius:50%;
-  right:-180px;
-  top:-160px;
+.hero::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:var(--rainbow);
 }
+.hero .orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.5;pointer-events:none}
+.hero .orb.o1{width:340px;height:340px;right:-120px;top:-120px;border:2px solid rgba(255,230,0,.25)}
+.hero .orb.o2{width:200px;height:200px;left:-80px;bottom:-60px;border:2px solid rgba(255,255,255,.15)}
 
-.sponsor-hero::after{
-  content:"";
-  position:absolute;
-  width:260px;
-  height:260px;
-  border:1px solid rgba(45,242,19,.14);
-  border-radius:50%;
-  left:-130px;
-  bottom:-140px;
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;
 }
-
-.hero-inner{
-  position:relative;
-  z-index:2;
-  max-width:1050px;
-  margin:auto;
-  text-align:center;
+.hero-logo img{
+  width:220px;height:220px;border-radius:50%;
+  filter:drop-shadow(0 14px 30px rgba(0,0,0,.45));
 }
-
-.brand{
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  margin:0 0 18px;
-  padding:8px 16px;
-  border:1px solid rgba(255,255,255,.18);
-  border-radius:999px;
-  background:rgba(255,255,255,.07);
-  color:var(--yellow);
-  font-size:14px;
-  font-weight:700;
-  letter-spacing:.5px;
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:7px 14px;border-radius:999px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  color:var(--yellow);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
 }
-
-.brand::before{
-  content:"●";
-  color:var(--lime);
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--yellow);box-shadow:0 0 12px var(--yellow)}
+.hero h1{
+  margin:16px 0 6px;
+  font-size:clamp(34px,6vw,64px);
+  line-height:1.05;font-weight:900;letter-spacing:-.02em;
 }
-
-.hero-title{
-  margin:0;
-  font-size:clamp(36px,7vw,72px);
-  line-height:1.05;
-  font-weight:800;
+.hero h1 .hl{
+  background:linear-gradient(90deg,#ffe600,#ffb300,#ff6aa8);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
 }
+.hero .ta-title{margin:0;font-size:clamp(20px,3vw,28px);font-weight:700;color:#cfe3ff}
+.hero-lead{max-width:640px;margin:16px 0 0;font-size:17px;color:rgba(255,255,255,.88)}
+.hero-lead-ta{max-width:640px;margin:8px 0 0;font-size:15px;color:rgba(255,255,255,.7)}
 
-.hero-title span{
-  color:var(--lime);
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:14px 24px;border-radius:999px;font-weight:800;font-size:16px;
+  text-decoration:none;border:0;cursor:pointer;transition:transform .15s, box-shadow .15s;
 }
-
-.hero-subtitle{
-  max-width:720px;
-  margin:20px auto 0;
-  color:rgba(255,255,255,.82);
-  font-size:18px;
-  line-height:1.7;
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{
+  background:linear-gradient(135deg,var(--gold1),var(--gold2) 45%,var(--gold3));
+  color:#2b1d00;box-shadow:0 10px 28px rgba(245,197,66,.45);
 }
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.35)}
 
-.event-info{
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:12px;
-  margin-top:28px;
+.event-strip{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  margin-top:36px;position:relative;z-index:2;
 }
-
-.event-pill{
-  padding:10px 17px;
-  border-radius:12px;
-  background:rgba(255,255,255,.08);
-  border:1px solid rgba(255,255,255,.12);
-  font-weight:600;
-  font-size:14px;
+.event-card{
+  border-radius:16px;padding:14px 16px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(6px);
+  display:flex;gap:12px;align-items:center;
 }
+.event-card .ic{
+  flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:22px;
+}
+.event-card:nth-child(1) .ic{background:var(--red)}
+.event-card:nth-child(2) .ic{background:var(--blue)}
+.event-card:nth-child(3) .ic{background:var(--green)}
+.event-card small{display:block;color:rgba(255,255,255,.65);font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.event-card b{font-size:15px}
 
-/* =========================
-   NAV
-========================= */
-
+/* ============ NAV ============ */
 .top-nav{
-  background:white;
-  border-bottom:1px solid var(--border);
-  position:sticky;
-  top:0;
-  z-index:20;
+  position:sticky;top:0;z-index:30;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
 }
-
-.nav-inner{
-  max-width:1050px;
-  margin:auto;
-  padding:12px 20px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-}
-
-.back-link{
-  text-decoration:none;
-  color:var(--green);
-  font-weight:700;
-  font-size:15px;
-}
-
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 18px;max-width:1120px;margin:0 auto}
+.nav-links{display:flex;gap:18px;align-items:center}
+.nav-links a{text-decoration:none;font-weight:600;font-size:14px;color:var(--navy)}
+.nav-links a:hover{color:var(--pink)}
+.back-link{text-decoration:none;font-weight:700;color:var(--navy);font-size:14px}
 .nav-cta{
-  text-decoration:none;
-  background:var(--green);
-  color:white;
-  padding:9px 16px;
-  border-radius:10px;
-  font-weight:700;
+  text-decoration:none;color:#fff;font-weight:800;font-size:14px;
+  padding:9px 18px;border-radius:999px;
+  background:linear-gradient(135deg,var(--red),var(--pink));
+  box-shadow:0 6px 16px rgba(214,36,159,.3);
 }
 
-/* =========================
-   MAIN
-========================= */
+/* ============ SECTIONS ============ */
+section{padding:70px 0}
+.section-head{text-align:center;max-width:760px;margin:0 auto 40px}
+.eyebrow{
+  display:inline-block;padding:6px 14px;border-radius:999px;
+  font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--pink);background:rgba(214,36,159,.1);
+}
+.section-head h2{
+  margin:14px 0 6px;font-size:clamp(28px,4.4vw,44px);line-height:1.12;font-weight:900;color:var(--navy);letter-spacing:-.01em;
+}
+.section-head .ta{margin:0 0 12px;font-size:18px;font-weight:700;color:var(--blue)}
+.section-head p{margin:0;color:var(--muted);font-size:16px}
 
-.page{
-  max-width:1050px;
-  margin:auto;
-  padding:42px 18px 80px;
+/* Why sponsor */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why{
+  position:relative;overflow:hidden;
+  border-radius:22px;padding:26px 22px;color:#fff;
+  box-shadow:0 14px 34px rgba(11,42,107,.15);
+  transition:transform .2s;
+}
+.why:hover{transform:translateY(-4px)}
+.why::after{
+  content:"";position:absolute;right:-40px;top:-40px;width:130px;height:130px;border-radius:50%;
+  background:rgba(255,255,255,.14);
+}
+.why .ic{font-size:34px;margin-bottom:12px}
+.why h3{margin:0 0 6px;font-size:19px;font-weight:800}
+.why p{margin:0;font-size:14px;color:rgba(255,255,255,.9)}
+.why .ta{margin-top:10px;font-size:13px;color:rgba(255,255,255,.78)}
+.w1{background:linear-gradient(145deg,#ff4d4d,var(--red))}
+.w2{background:linear-gradient(145deg,#3d86ff,var(--blue))}
+.w3{background:linear-gradient(145deg,#2fc061,var(--green))}
+.w4{background:linear-gradient(145deg,#b04de0,var(--purple))}
+
+/* Audience band */
+.audience{
+  margin-top:34px;border-radius:24px;padding:28px;
+  background:var(--navy);color:#fff;
+  display:grid;grid-template-columns:1.1fr 2fr;gap:26px;align-items:center;
+  position:relative;overflow:hidden;
+}
+.audience::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(var(--red),var(--yellow),var(--green),var(--blue),var(--pink))}
+.audience h3{margin:0;font-size:24px;font-weight:900}
+.audience h3 span{color:var(--yellow)}
+.audience p{margin:8px 0 0;color:rgba(255,255,255,.75);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{
+  padding:9px 15px;border-radius:999px;font-weight:700;font-size:14px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
 }
 
-/* =========================
-   SECTION HEADER
-========================= */
+/* Brand touchpoints */
+.touch{background:#fff}
+.touch-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.tp{
+  border-radius:18px;padding:20px 14px;text-align:center;
+  background:var(--bg);border:1px solid var(--line);
+  transition:transform .2s, box-shadow .2s;
+}
+.tp:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(11,42,107,.1)}
+.tp .ic{
+  width:56px;height:56px;margin:0 auto 10px;border-radius:16px;display:grid;place-items:center;font-size:26px;
+  background:color-mix(in srgb,var(--c) 16%,#fff);
+  border:2px solid color-mix(in srgb,var(--c) 40%,#fff);
+}
+.tp b{display:block;font-size:14px;color:var(--navy)}
+.tp span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 
-.section-heading{
-  text-align:center;
-  margin-bottom:28px;
+/* ============ PACKAGES / FORM ============ */
+.packages{background:linear-gradient(180deg,var(--bg),#eef2fb)}
+#f{scroll-margin-top:70px}
+
+.tier input{position:absolute;opacity:0;pointer-events:none}
+
+/* Premium tiers */
+.premium{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:20px;align-items:stretch}
+.premium .tier{position:relative}
+.premium label{
+  position:relative;display:flex;flex-direction:column;height:100%;
+  border-radius:26px;padding:28px 24px 24px;cursor:pointer;
+  background:#fff;border:2px solid var(--line);
+  box-shadow:0 14px 34px rgba(11,42,107,.08);
+  transition:transform .2s, box-shadow .2s, border-color .2s;
+}
+.premium label:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(11,42,107,.15)}
+.premium .badge{
+  align-self:flex-start;padding:5px 12px;border-radius:999px;
+  font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+}
+.premium .medal{font-size:40px;margin:14px 0 4px}
+.premium .name{font-size:24px;font-weight:900;color:var(--navy);line-height:1.15}
+.premium .name small{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-top:2px}
+.premium .price{font-size:36px;font-weight:900;margin:14px 0 4px;letter-spacing:-.02em}
+.premium .price span{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0}
+.premium ul{list-style:none;margin:14px 0 20px;padding:0;display:grid;gap:9px;flex:1}
+.premium li{display:flex;gap:9px;font-size:14px;color:#2a3446}
+.premium li::before{content:"✓";flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:900;color:#fff;background:var(--tick,var(--green))}
+.premium .pick{
+  text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:15px;
+  background:var(--bg);color:var(--navy);border:2px solid var(--line);transition:.2s;
+}
+.premium .pick::before{content:"Select this package"}
+.premium input:checked + label .pick::before{content:"✓ Selected"}
+
+/* Title - gold */
+.t-title label{
+  background:linear-gradient(160deg,#1a1036,#0b2a6b 60%,#123b8c);
+  border:2px solid var(--gold2);color:#fff;
+  box-shadow:0 20px 50px rgba(184,134,11,.35);
+}
+.t-title label::after{
+  content:"";position:absolute;inset:-2px;border-radius:26px;padding:2px;pointer-events:none;
+  background:linear-gradient(135deg,var(--gold1),var(--gold2),var(--gold3),var(--gold1));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+}
+.t-title .badge{background:linear-gradient(135deg,var(--gold1),var(--gold2));color:#3a2600}
+.t-title .name{color:#fff}
+.t-title .name small{color:#cfd9f2}
+.t-title .price{background:linear-gradient(90deg,var(--gold1),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.t-title .price span{color:#cfd9f2;-webkit-text-fill-color:#cfd9f2}
+.t-title li{color:#e9eefb}
+.t-title li::before{background:var(--gold2);color:#3a2600}
+.t-title .pick{background:linear-gradient(135deg,var(--gold1),var(--gold2) 50%,var(--gold3));color:#2b1d00;border-color:transparent}
+.t-title input:checked + label{box-shadow:0 0 0 5px rgba(245,197,66,.45),0 24px 54px rgba(184,134,11,.45)}
+
+/* Gold */
+.t-gold .badge{background:#fff4cc;color:#8a6400}
+.t-gold .price{color:#c48a00}
+.t-gold{--tick:#e0a800}
+.t-gold input:checked + label{border-color:#e0a800;box-shadow:0 0 0 5px rgba(224,168,0,.2)}
+.t-gold input:checked + label .pick{background:#e0a800;color:#fff;border-color:#e0a800}
+
+/* Silver */
+.t-silver .badge{background:#e8eef7;color:#40536e}
+.t-silver .price{color:#5d7391}
+.t-silver{--tick:#7d93b2}
+.t-silver input:checked + label{border-color:#7d93b2;box-shadow:0 0 0 5px rgba(125,147,178,.25)}
+.t-silver input:checked + label .pick{background:#5d7391;color:#fff;border-color:#5d7391}
+
+/* Category partners */
+.sub-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:56px 0 18px;flex-wrap:wrap}
+.sub-head h3{margin:0;font-size:26px;font-weight:900;color:var(--navy)}
+.sub-head p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.sub-head .tag{
+  padding:8px 16px;border-radius:999px;font-weight:800;font-size:14px;color:#fff;
+  background:linear-gradient(135deg,var(--green),var(--teal));
 }
 
-.section-heading .eyebrow{
-  color:#3d7d33;
-  font-size:14px;
-  font-weight:800;
-  text-transform:uppercase;
-  letter-spacing:1px;
+.partners{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.partners .tier{position:relative}
+.partners label{
+  display:flex;flex-direction:column;height:100%;cursor:pointer;
+  border-radius:20px;padding:18px;background:#fff;
+  border:2px solid var(--line);position:relative;overflow:hidden;
+  transition:transform .2s, box-shadow .2s, border-color .2s;
 }
-
-.section-heading h2{
-  margin:7px 0 8px;
-  font-size:clamp(28px,5vw,42px);
-  color:var(--green);
+.partners label::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--c)}
+.partners label:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(11,42,107,.12)}
+.partners .ic{
+  width:50px;height:50px;border-radius:14px;display:grid;place-items:center;font-size:24px;margin-bottom:12px;
+  background:color-mix(in srgb,var(--c) 15%,#fff);
 }
-
-.section-heading p{
-  margin:0 auto;
-  max-width:650px;
-  color:var(--muted);
-  line-height:1.7;
+.partners b{font-size:16px;color:var(--navy)}
+.partners span{display:block;font-size:13px;color:var(--muted);margin-top:4px;flex:1}
+.partners em{
+  font-style:normal;align-self:flex-start;margin-top:12px;padding:4px 10px;border-radius:8px;
+  font-size:13px;font-weight:800;color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff);
 }
-
-/* =========================
-   SPONSOR HIGHLIGHT
-========================= */
-
-.impact-box{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-  margin-bottom:40px;
+.partners input:checked + label{
+  border-color:var(--c);
+  background:color-mix(in srgb,var(--c) 7%,#fff);
+  box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 22%,transparent);
 }
+.partners input:checked + label em{background:var(--c);color:#fff}
 
-.impact-card{
-  background:white;
-  border:1px solid var(--border);
-  border-radius:18px;
-  padding:22px;
-  text-align:center;
-  box-shadow:0 8px 30px rgba(0,0,0,.04);
+/* Focus-visible for radio cards */
+.tier input:focus-visible + label{outline:3px solid var(--blue);outline-offset:3px}
+
+/* ============ DETAILS ============ */
+.details{
+  margin-top:56px;border-radius:28px;background:#fff;
+  box-shadow:0 20px 50px rgba(11,42,107,.1);overflow:hidden;
 }
-
-.impact-icon{
-  font-size:28px;
-  margin-bottom:7px;
+.details-head{
+  padding:26px 30px;color:#fff;
+  background:linear-gradient(120deg,var(--navy),var(--blue) 60%,var(--purple));
+  display:flex;gap:16px;align-items:center;
 }
-
-.impact-card strong{
-  display:block;
-  font-size:18px;
-  color:var(--green);
+.details-head .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:rgba(255,255,255,.15)}
+.details-head h3{margin:0;font-size:24px;font-weight:900}
+.details-head p{margin:2px 0 0;color:rgba(255,255,255,.8);font-size:14px}
+.selected-pill{
+  margin-left:auto;padding:8px 14px;border-radius:999px;font-weight:800;font-size:13px;
+  background:var(--yellow);color:#2b2300;white-space:nowrap;
 }
+.selected-pill[hidden]{display:none}
+.details-body{padding:30px}
 
-.impact-card span{
-  color:var(--muted);
-  font-size:13px;
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;color:#26324a;font-size:14px}
+.field label .ta{font-weight:500;color:var(--muted);font-size:13px}
+.required{color:var(--red)}
+.field input,.field textarea{
+  width:100%;border:1.5px solid #d9e0ec;border-radius:14px;padding:13px 15px;font-size:15px;
+  background:#fbfcfe;outline:none;transition:.2s;color:var(--ink);
 }
-
-/* =========================
-   FORM CARD
-========================= */
-
-.sponsor-card{
-  background:white;
-  border:1px solid var(--border);
-  border-radius:24px;
-  padding:clamp(20px,4vw,38px);
-  box-shadow:0 15px 50px rgba(10,33,7,.08);
-}
-
-.form-title{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  margin-bottom:8px;
-}
-
-.form-title-icon{
-  width:45px;
-  height:45px;
-  display:grid;
-  place-items:center;
-  border-radius:13px;
-  background:var(--green);
-  color:var(--yellow);
-  font-size:23px;
-}
-
-.form-title h2{
-  margin:0;
-  color:var(--green);
-  font-size:25px;
-}
-
-.form-description{
-  color:var(--muted);
-  margin:0 0 25px;
-}
-
-/* =========================
-   TIER GRID
-========================= */
-
-.tiers{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:14px;
-  margin:18px 0 30px;
-}
-
-.tier{
-  position:relative;
-}
-
-.tier input{
-  position:absolute;
-  opacity:0;
-  pointer-events:none;
-}
-
-.tier label{
-  display:block;
-  height:100%;
-  padding:18px;
-  border:2px solid #e7eae7;
-  border-radius:16px;
-  cursor:pointer;
-  transition:.2s ease;
-  background:#fff;
-}
-
-.tier label:hover{
-  border-color:#8fdc82;
-  transform:translateY(-2px);
-  box-shadow:0 8px 25px rgba(10,33,7,.07);
-}
-
-.tier input:checked + label{
-  border-color:var(--lime);
-  background:#f4fff1;
-  box-shadow:0 0 0 3px rgba(45,242,19,.12);
-}
-
-.tier-top{
-  display:flex;
-  justify-content:space-between;
-  align-items:flex-start;
-  gap:12px;
-}
-
-.tier-name{
-  font-size:18px;
-  font-weight:800;
-  color:var(--green);
-}
-
-.tier-price{
-  white-space:nowrap;
-  padding:5px 9px;
-  background:var(--green);
-  color:white;
-  border-radius:8px;
-  font-size:13px;
-  font-weight:800;
-}
-
-.tier-description{
-  display:block;
-  margin-top:7px;
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.5;
-}
-
-.partner-badge{
-  display:inline-block;
-  margin-top:9px;
-  padding:4px 8px;
-  background:#f1f4ef;
-  border-radius:6px;
-  color:#477040;
-  font-size:11px;
-  font-weight:700;
-}
-
-/* =========================
-   FORM GRID
-========================= */
-
-.form-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
-}
-
-.field{
-  display:flex;
-  flex-direction:column;
-  gap:7px;
-}
-
-.field.full{
-  grid-column:1/-1;
-}
-
-.field label{
-  font-weight:700;
-  color:#26352a;
-  font-size:14px;
-}
-
-.required{
-  color:#d32f2f;
-}
-
-.field input,
-.field textarea{
-  width:100%;
-  border:1px solid #dfe4df;
-  border-radius:12px;
-  padding:13px 14px;
-  font-size:15px;
-  outline:none;
-  background:#fff;
-  transition:.2s;
-}
-
-.field input:focus,
-.field textarea:focus{
-  border-color:#73c868;
-  box-shadow:0 0 0 3px rgba(45,242,19,.10);
-}
-
-.field textarea{
-  resize:vertical;
-  min-height:100px;
-}
-
-/* =========================
-   UPLOAD
-========================= */
-
-.upload-box{
-  border:2px dashed #cfd8cf;
-  border-radius:14px;
-  padding:18px;
-  background:#fafcf9;
-}
-
-.upload-box input{
-  border:0;
-  padding:5px 0;
-  background:transparent;
-}
-
-.upload-note{
-  color:#7a857c;
-  font-size:12px;
-  margin-top:7px;
-}
-
-/* =========================
-   PAYMENT INFO
-========================= */
+.field input:focus,.field textarea:focus{border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(27,95,193,.12)}
+.field textarea{resize:vertical;min-height:100px}
+.upload-box{border:2px dashed #c6d3ea;border-radius:16px;padding:18px;background:#f5f8ff}
+.upload-box input{border:0;padding:4px 0;background:transparent}
+.upload-note{color:var(--muted);font-size:12px;margin-top:6px}
 
 .payment-note{
-  margin:25px 0;
-  padding:17px;
-  border-radius:14px;
-  background:#fffbea;
-  border:1px solid #f1e49c;
+  margin:26px 0 6px;padding:18px 20px;border-radius:18px;
+  background:linear-gradient(135deg,#fff9db,#ffefc2);border:1px solid #f3d675;
+  display:flex;gap:14px;
 }
+.payment-note .ic{font-size:26px}
+.payment-note strong{color:#6d5100}
+.payment-note p{margin:4px 0 0;color:#6e6236;font-size:14px}
 
-.payment-note strong{
-  color:#725e00;
-}
-
-.payment-note p{
-  margin:5px 0 0;
-  color:#756c3b;
-  font-size:13px;
-}
-
-/* =========================
-   ERROR
-========================= */
-
-.err{
-  min-height:22px;
-  margin:12px 0;
-  color:var(--danger);
-  font-weight:600;
-}
-
-/* =========================
-   BUTTON
-========================= */
+.err{min-height:22px;margin:12px 0;color:var(--red);font-weight:700}
 
 .submit-btn{
-  width:100%;
-  border:0;
-  border-radius:14px;
-  padding:16px 20px;
-  background:var(--green);
-  color:white;
-  font-size:17px;
-  font-weight:800;
-  cursor:pointer;
-  transition:.2s;
+  width:100%;border:0;border-radius:18px;padding:18px 20px;cursor:pointer;
+  font-size:18px;font-weight:900;color:#fff;
+  background:linear-gradient(135deg,var(--red),var(--pink) 55%,var(--purple));
+  box-shadow:0 14px 30px rgba(214,36,159,.35);transition:transform .15s, box-shadow .15s;
 }
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(214,36,159,.45)}
+.submit-btn:disabled{opacity:.65;cursor:not-allowed;transform:none}
+.submit-note{text-align:center;color:var(--muted);font-size:12px;margin:12px 0 0}
 
-.submit-btn:hover{
-  background:#123d0d;
-  transform:translateY(-1px);
+/* ============ CONTACT BAND ============ */
+.contact-band{
+  margin-top:56px;border-radius:28px;padding:34px;
+  background:
+    radial-gradient(60% 100% at 100% 0%,rgba(255,230,0,.25),transparent 60%),
+    linear-gradient(135deg,var(--green),var(--teal));
+  color:#fff;display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center;
 }
-
-.submit-btn:disabled{
-  opacity:.65;
-  cursor:not-allowed;
-  transform:none;
+.contact-band h3{margin:0;font-size:26px;font-weight:900}
+.contact-band p{margin:8px 0 0;color:rgba(255,255,255,.88)}
+.contact-actions{display:grid;gap:10px}
+.call{
+  display:flex;align-items:center;gap:12px;text-decoration:none;
+  padding:14px 18px;border-radius:16px;background:#fff;color:var(--navy);font-weight:800;
+  box-shadow:0 8px 20px rgba(0,0,0,.12);transition:transform .15s;
 }
+.call:hover{transform:translateY(-2px)}
+.call .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--green);color:#fff}
+.call small{display:block;font-weight:600;color:var(--muted);font-size:12px}
 
-.submit-note{
-  text-align:center;
-  color:#7a857c;
-  font-size:12px;
-  margin:10px 0 0;
-}
-
-/* =========================
-   SUCCESS
-========================= */
-
+/* ============ SUCCESS ============ */
 .success{
-  text-align:center;
-  background:white;
-  border:1px solid #cfe8ca;
-  border-radius:24px;
-  padding:50px 25px;
-  box-shadow:0 15px 50px rgba(10,33,7,.07);
+  text-align:center;background:#fff;border-radius:28px;padding:54px 26px;
+  box-shadow:0 20px 50px rgba(11,42,107,.1);border-top:7px solid transparent;
+  border-image:var(--rainbow) 1;
 }
-
 .success-icon{
-  width:70px;
-  height:70px;
-  margin:0 auto 15px;
-  display:grid;
-  place-items:center;
-  border-radius:50%;
-  background:#e9ffe5;
-  font-size:35px;
+  width:84px;height:84px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;
+  font-size:40px;color:#fff;background:linear-gradient(135deg,var(--green),var(--teal));
+  box-shadow:0 12px 26px rgba(29,138,58,.35);
 }
+.success h2{margin:0 0 10px;font-size:34px;font-weight:900;color:var(--navy)}
+.success p{color:var(--muted);max-width:560px;margin:8px auto}
 
-.success h2{
-  color:var(--green);
-  margin:0 0 10px;
-  font-size:32px;
-}
-
-.success p{
-  color:var(--muted);
-  line-height:1.7;
-}
-
-.contact{
-  display:inline-block;
-  margin-top:12px;
-  padding:10px 16px;
-  border-radius:10px;
-  background:var(--green);
-  color:white;
-  text-decoration:none;
-  font-weight:700;
-}
-
-/* =========================
-   FOOTER
-========================= */
-
+/* ============ FOOTER ============ */
 .footer{
-  background:var(--green);
-  color:white;
-  text-align:center;
-  padding:28px 18px;
+  position:relative;background:var(--navy-deep);color:#fff;text-align:center;padding:40px 18px 30px;
 }
+.footer::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--rainbow)}
+.footer img{width:72px;height:72px;margin:0 auto 10px;border-radius:50%}
+.footer strong{color:var(--yellow);letter-spacing:.1em}
+.footer p{margin:6px 0;color:rgba(255,255,255,.7);font-size:14px}
+.footer a{color:#cfe3ff}
 
-.footer strong{
-  color:var(--yellow);
+/* ============ RESPONSIVE ============ */
+@media(max-width:980px){
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .touch-grid{grid-template-columns:repeat(3,1fr)}
+  .premium{grid-template-columns:1fr}
+  .partners{grid-template-columns:repeat(2,1fr)}
+  .audience{grid-template-columns:1fr}
+  .contact-band{grid-template-columns:1fr}
+  .nav-links{display:none}
 }
-
-.footer p{
-  margin:5px 0;
-  color:rgba(255,255,255,.7);
-  font-size:13px;
-}
-
-/* =========================
-   MOBILE
-========================= */
-
 @media(max-width:700px){
-
-  .sponsor-hero{
-    padding:34px 16px 42px;
-  }
-
-  .hero-title{
-    font-size:38px;
-  }
-
-  .hero-subtitle{
-    font-size:15px;
-  }
-
-  .event-info{
-    gap:8px;
-  }
-
-  .event-pill{
-    font-size:12px;
-    padding:8px 11px;
-  }
-
-  .nav-inner{
-    padding:10px 14px;
-  }
-
-  .nav-cta{
-    display:none;
-  }
-
-  .page{
-    padding:28px 12px 55px;
-  }
-
-  .impact-box{
-    grid-template-columns:1fr;
-  }
-
-  .tiers{
-    grid-template-columns:1fr;
-  }
-
-  .form-grid{
-    grid-template-columns:1fr;
-  }
-
-  .field.full{
-    grid-column:auto;
-  }
-
-  .sponsor-card{
-    border-radius:18px;
-    padding:18px;
-  }
-
-  .tier-top{
-    flex-direction:column;
-    gap:8px;
-  }
-
-  .tier-price{
-    align-self:flex-start;
-  }
-
+  section{padding:50px 0}
+  .hero{padding:32px 0 48px;text-align:center}
+  .hero-grid{grid-template-columns:1fr;gap:18px;justify-items:center}
+  .hero-logo img{width:140px;height:140px}
+  .hero-lead,.hero-lead-ta{margin-left:auto;margin-right:auto;font-size:15px}
+  .hero-cta{justify-content:center}
+  .hero-cta .btn{width:100%;max-width:340px}
+  .event-strip{grid-template-columns:1fr;text-align:left}
+  .why-grid{grid-template-columns:1fr}
+  .touch-grid{grid-template-columns:repeat(2,1fr)}
+  .partners{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .details-head{flex-wrap:wrap;padding:22px}
+  .selected-pill{margin-left:0}
+  .details-body{padding:20px}
+  .contact-band{padding:24px}
+  .back-link{font-size:13px}
 }
-
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 
 <body>
 
-<!-- =========================
-     HERO
-========================= -->
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <span class="orb o1"></span><span class="orb o2"></span>
 
-<header class="sponsor-hero">
+  <div class="wrap">
+    <div class="hero-grid">
 
-  <div class="hero-inner">
-
-    <div class="brand">
-      CHENNAI MARATHON FRIENDS
-    </div>
-
-    <h1 class="hero-title">
-      ஸ்பான்சர் <span>ஆகுங்கள்</span>
-    </h1>
-
-    <p class="hero-subtitle">
-      போதை விழிப்புணர்வு மாரத்தான் 2026-க்கு உங்கள் நிறுவனத்தின்
-      ஆதரவை வழங்குங்கள். ஒன்றாக ஓடி, ஒரு நல்ல எதிர்காலத்தை உருவாக்குவோம்.
-    </p>
-
-    <div class="event-info">
-
-      <div class="event-pill">
-        📅 26 December 2026
-      </div>
-
-      <div class="event-pill">
-        ⏰ காலை 5:00
-      </div>
-
-      <div class="event-pill">
-        📍 மடுவின்கரை அரசு மேல்நிலைப் பள்ளி, கிண்டி, சென்னை
-      </div>
-
-    </div>
-
-  </div>
-
-</header>
-
-
-<!-- =========================
-     NAV
-========================= -->
-
-<nav class="top-nav">
-
-  <div class="nav-inner">
-
-    <a href="index.html" class="back-link">
-      ← Runner Registration
-    </a>
-
-    <a href="#sponsor-form" class="nav-cta">
-      Sponsor Now
-    </a>
-
-  </div>
-
-</nav>
-
-
-<!-- =========================
-     MAIN
-========================= -->
-
-<main class="page">
-
-
-  <!-- IMPACT -->
-
-  <section>
-
-    <div class="section-heading">
-
-      <div class="eyebrow">
-        Make an Impact
-      </div>
-
-      <h2>
-        உங்கள் ஆதரவு ஒரு மாற்றத்தை உருவாக்கும்
-      </h2>
-
-      <p>
-        இந்த விழிப்புணர்வு மாரத்தான் மூலம் இளைஞர்கள் மற்றும்
-        பொதுமக்களிடையே போதைப்பொருள் எதிர்ப்பு விழிப்புணர்வை
-        உருவாக்குவதற்கு உங்கள் பங்களிப்பு உதவும்.
-      </p>
-
-    </div>
-
-
-    <div class="impact-box">
-
-      <div class="impact-card">
-        <div class="impact-icon">🏃</div>
-        <strong>Awareness Run</strong>
-        <span>போதை எதிர்ப்பு விழிப்புணர்வு</span>
-      </div>
-
-      <div class="impact-card">
-        <div class="impact-icon">🤝</div>
-        <strong>Community Support</strong>
-        <span>சமூகத்தின் ஒன்றுபட்ட ஆதரவு</span>
-      </div>
-
-      <div class="impact-card">
-        <div class="impact-icon">🌱</div>
-        <strong>Better Tomorrow</strong>
-        <span>ஆரோக்கியமான எதிர்காலம்</span>
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- =========================
-       FORM
-  ========================= -->
-
-  <form
-    id="f"
-    class="sponsor-card"
-    novalidate
-    id="sponsor-form"
-  >
-
-    <div class="form-title">
-
-      <div class="form-title-icon">
-        🤝
-      </div>
+      <picture class="hero-logo">
+        <source type="image/webp" srcset="img/logo-256.webp 256w, img/logo-512.webp 512w" sizes="(min-width:700px) 220px, 140px">
+        <img src="img/logo-512.png" width="512" height="512" alt="Chennai Marathon Friends logo">
+      </picture>
 
       <div>
-        <h2>Choose Your Sponsorship</h2>
+        <span class="kicker">Chennai Marathon Friends · Sponsorship 2026</span>
+
+        <h1>Put your brand at the <span class="hl">finish line of change</span></h1>
+        <p class="ta-title" lang="ta">போதை விழிப்புணர்வு மாரத்தான் 2026 — ஸ்பான்சர் ஆகுங்கள்</p>
+
+        <p class="hero-lead">
+          Partner with Chennai's Anti-Drug Awareness Marathon and connect your brand with
+          runners, families, students and the wider community — on the road, on stage and online,
+          while standing for a drug-free generation.
+        </p>
+        <p class="hero-lead-ta" lang="ta">
+          போதை விழிப்புணர்வு மாரத்தான் 2026-க்கு உங்கள் நிறுவனத்தின் ஆதரவை வழங்குங்கள்.
+          ஒன்றாக ஓடி, ஒரு நல்ல எதிர்காலத்தை உருவாக்குவோம்.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#packages" class="btn btn-gold">✦ View Sponsorship Packages</a>
+          <a href="tel:+919384280149" class="btn btn-ghost">📞 Talk to our team</a>
+        </div>
       </div>
 
     </div>
 
-    <p class="form-description">
-      உங்களுக்கு ஏற்ற sponsorship / partner category-ஐ தேர்வு செய்து
-      உங்கள் விவரங்களை பதிவு செய்யுங்கள்.
-    </p>
-
-
-    <!-- =========================
-         SPONSOR TIERS
-    ========================= -->
-
-    <div class="tiers">
-
-
-      <!-- TITLE -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="title"
-          name="tier"
-          value="Title Sponsor|100000"
-          required
-        >
-
-        <label for="title">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🏆 Title Sponsor
-            </div>
-
-            <div class="tier-price">
-              ₹1,00,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Name on banner, T-shirt and main stage.
-          </span>
-
-          <span class="partner-badge">
-            PREMIUM VISIBILITY
-          </span>
-
-        </label>
-
+    <div class="event-strip">
+      <div class="event-card">
+        <div class="ic">📅</div>
+        <div><small>Date</small><b>Saturday, 26 December 2026</b></div>
       </div>
-
-
-      <!-- GOLD -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="gold"
-          name="tier"
-          value="Gold|50000"
-        >
-
-        <label for="gold">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🥇 Gold Sponsor
-            </div>
-
-            <div class="tier-price">
-              ₹50,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Logo on T-shirt and main event banners.
-          </span>
-
-          <span class="partner-badge">
-            HIGH VISIBILITY
-          </span>
-
-        </label>
-
+      <div class="event-card">
+        <div class="ic">⏰</div>
+        <div><small>Start time</small><b>5:00 AM <span lang="ta">· காலை 5:00</span></b></div>
       </div>
-
-
-      <!-- SILVER -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="silver"
-          name="tier"
-          value="Silver|25000"
-        >
-
-        <label for="silver">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🥈 Silver Sponsor
-            </div>
-
-            <div class="tier-price">
-              ₹25,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Logo on event banners and promotional materials.
-          </span>
-
-          <span class="partner-badge">
-            EVENT VISIBILITY
-          </span>
-
-        </label>
-
+      <div class="event-card">
+        <div class="ic">📍</div>
+        <div><small>Venue</small><b>Maduvinkarai Govt. Hr. Sec. School, Guindy, Chennai</b></div>
       </div>
-
-
-      <!-- SUPPORTER -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="supporter"
-          name="tier"
-          value="Supporter|10000"
-        >
-
-        <label for="supporter">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🤝 Supporter
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Name on supporter / thank-you board.
-          </span>
-
-          <span class="partner-badge">
-            COMMUNITY SUPPORT
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- SPORTS -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="sports"
-          name="tier"
-          value="Sports Partner|10000"
-        >
-
-        <label for="sports">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🏃 Sports Partner
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Sports equipment, training or sports support.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- FITNESS -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="fitness"
-          name="tier"
-          value="Fitness Partner|10000"
-        >
-
-        <label for="fitness">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              💪 Fitness Partner
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Fitness, gym or training support.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- RADIO -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="radio"
-          name="tier"
-          value="Radio Partner|10000"
-        >
-
-        <label for="radio">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              📻 Radio Partner
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Radio promotion and media support.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- HYDRATION -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="hydration"
-          name="tier"
-          value="Hydration Partner|10000"
-        >
-
-        <label for="hydration">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              💧 Hydration Partner
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Drinking water and hydration support.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- ENERGY -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="energy"
-          name="tier"
-          value="Energy Partner|10000"
-        >
-
-        <label for="energy">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              ⚡ Energy Partner
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Energy drinks, nutrition or refreshments.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- ACCESSORY -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="accessory"
-          name="tier"
-          value="Accessory Partner|10000"
-        >
-
-        <label for="accessory">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🎒 Accessory Partner
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Caps, bags, accessories or participant kits.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- ORGANIC -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="organic"
-          name="tier"
-          value="Organic Partner|10000"
-        >
-
-        <label for="organic">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🌱 Organic Partner
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Organic, natural or eco-friendly products.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- NGO -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="ngo"
-          name="tier"
-          value="NGO Partner|10000"
-        >
-
-        <label for="ngo">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🤝 NGO Partner
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Social awareness and community support.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- MEDICAL -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="medical"
-          name="tier"
-          value="Medical Partner|10000"
-        >
-
-        <label for="medical">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🩺 Medical Partner
-            </div>
-
-            <div class="tier-price">
-              ₹10,000
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Medical team, first aid and emergency support.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- SUPPORT BY -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="supportby"
-          name="tier"
-          value="Support By|0"
-        >
-
-        <label for="supportby">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              ❤️ Support By
-            </div>
-
-            <div class="tier-price">
-              Custom
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Event materials, services, products or other support.
-          </span>
-
-        </label>
-
-      </div>
-
-
-      <!-- CUSTOM -->
-
-      <div class="tier">
-
-        <input
-          type="radio"
-          id="custom"
-          name="tier"
-          value="Custom / In-kind Partner|0"
-        >
-
-        <label for="custom">
-
-          <div class="tier-top">
-
-            <div class="tier-name">
-              🎁 Custom / In-kind
-            </div>
-
-            <div class="tier-price">
-              Custom
-            </div>
-
-          </div>
-
-          <span class="tier-description">
-            Water, medals, refreshments, equipment, services, etc.
-          </span>
-
-        </label>
-
-      </div>
-
     </div>
+  </div>
+</header>
 
+<!-- ============ NAV ============ -->
+<nav class="top-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="back-link">← Runner Registration</a>
+    <div class="nav-links">
+      <a href="#why">Why Sponsor</a>
+      <a href="#visibility">Brand Visibility</a>
+      <a href="#packages">Packages</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#packages" class="nav-cta">Sponsor Now</a>
+  </div>
+</nav>
 
-    <!-- =========================
-         CONTACT DETAILS
-    ========================= -->
+<main>
 
-    <div class="form-grid">
-
-      <div class="field">
-
-        <label>
-          Organisation / Name
-          <span class="required">*</span>
-        </label>
-
-        <input
-          name="org_name"
-          placeholder="Company / Organisation name"
-          required
-        >
-
+  <!-- ============ WHY SPONSOR ============ -->
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why Sponsor</span>
+        <h2>More than a logo — a cause your customers will remember</h2>
+        <p class="ta" lang="ta">உங்கள் ஆதரவு ஒரு மாற்றத்தை உருவாக்கும்</p>
+        <p>
+          Premium brands choose purpose-led events because they earn trust, not just impressions.
+          This marathon gives your brand a visible, positive role in a campaign against tobacco,
+          alcohol and drug abuse.
+        </p>
       </div>
 
-
-      <div class="field">
-
-        <label>
-          Contact Person
-          <span class="required">*</span>
-        </label>
-
-        <input
-          name="contact_name"
-          placeholder="Contact person name"
-          required
-        >
-
+      <div class="why-grid">
+        <div class="why w1">
+          <div class="ic">🎯</div>
+          <h3>High-Impact Visibility</h3>
+          <p>Your brand on race T-shirts, banners, the start/finish area and the main stage.</p>
+          <p class="ta" lang="ta">அதிகபட்ச பிராண்ட் வெளிப்பாடு</p>
+        </div>
+        <div class="why w2">
+          <div class="ic">💙</div>
+          <h3>Purpose-Led Branding</h3>
+          <p>Be seen championing a drug-free society — a story customers and employees respect.</p>
+          <p class="ta" lang="ta">சமூக நோக்கமுள்ள பிராண்டிங்</p>
+        </div>
+        <div class="why w3">
+          <div class="ic">👨‍👩‍👧‍👦</div>
+          <h3>Families &amp; Youth</h3>
+          <p>Reach runners from age 6 to 40+ — students, young professionals, parents and seniors.</p>
+          <p class="ta" lang="ta">இளைஞர்கள் மற்றும் குடும்பங்களை சென்றடையுங்கள்</p>
+        </div>
+        <div class="why w4">
+          <div class="ic">🏢</div>
+          <h3>CSR That Shows</h3>
+          <p>A ready-made, on-ground CSR and employee-engagement activity in the heart of Chennai.</p>
+          <p class="ta" lang="ta">நேரடி சமூகப் பொறுப்பு (CSR) செயல்பாடு</p>
+        </div>
       </div>
 
+      <div class="audience">
+        <div>
+          <h3>Who you'll <span>reach</span></h3>
+          <p>A local, engaged, health-conscious audience in South Chennai.</p>
+        </div>
+        <div class="chips">
+          <span class="chip">🏃 Runners &amp; fitness enthusiasts</span>
+          <span class="chip">🎓 School &amp; college students</span>
+          <span class="chip">👪 Families &amp; parents</span>
+          <span class="chip">💼 Young professionals</span>
+          <span class="chip">🤝 Community &amp; social groups</span>
+          <span class="chip">📱 Social media followers</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-      <div class="field">
-
-        <label>
-          Mobile
-          <span class="required">*</span>
-        </label>
-
-        <input
-          name="mobile"
-          type="tel"
-          inputmode="numeric"
-          pattern="[0-9]{10}"
-          maxlength="10"
-          placeholder="10-digit mobile number"
-          required
-        >
-
+  <!-- ============ BRAND TOUCHPOINTS ============ -->
+  <section id="visibility" class="touch">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Visibility</span>
+        <h2>Where your brand will shine</h2>
+        <p class="ta" lang="ta">உங்கள் பிராண்ட் தெரியும் இடங்கள்</p>
+        <p>Touchpoints vary by package — the higher the tier, the more places your brand appears.</p>
       </div>
 
+      <div class="touch-grid">
+        <div class="tp" style="--c:var(--red)"><div class="ic">👕</div><b>Race T-Shirts</b><span>Worn on race day &amp; beyond</span></div>
+        <div class="tp" style="--c:var(--orange)"><div class="ic">🏁</div><b>Start / Finish Area</b><span>The most photographed spot</span></div>
+        <div class="tp" style="--c:var(--purple)"><div class="ic">🎤</div><b>Main Stage</b><span>Backdrop &amp; announcements</span></div>
+        <div class="tp" style="--c:var(--blue)"><div class="ic">🪧</div><b>Event Banners</b><span>Along the venue &amp; route</span></div>
+        <div class="tp" style="--c:var(--green)"><div class="ic">📣</div><b>Promotions</b><span>Posters &amp; promotional material</span></div>
+        <div class="tp" style="--c:var(--pink)"><div class="ic">📱</div><b>Social Media</b><span>Sponsor thank-you posts</span></div>
+        <div class="tp" style="--c:var(--teal)"><div class="ic">📻</div><b>Radio &amp; Media</b><span>With our media partners</span></div>
+        <div class="tp" style="--c:#e0a800"><div class="ic">📸</div><b>Photos &amp; Videos</b><span>Shared widely after the run</span></div>
+        <div class="tp" style="--c:#0aa2c0"><div class="ic">💧</div><b>Aid Stations</b><span>Category partner branding</span></div>
+        <div class="tp" style="--c:#7d93b2"><div class="ic">🙏</div><b>Thank-You Board</b><span>Every supporter recognised</span></div>
+      </div>
+    </div>
+  </section>
 
-      <div class="field">
-
-        <label>
-          Email
-        </label>
-
-        <input
-          name="email"
-          type="email"
-          placeholder="name@example.com"
-        >
-
+  <!-- ============ PACKAGES + FORM ============ -->
+  <section id="packages" class="packages">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Sponsorship Packages</span>
+        <h2>Choose your partnership</h2>
+        <p class="ta" lang="ta">உங்களுக்கு ஏற்ற sponsorship-ஐ தேர்வு செய்யுங்கள்</p>
+        <p>Select a package below, then fill in your details. Our team will get in touch within 24 hours to confirm.</p>
       </div>
 
+      <form id="f" novalidate>
 
-      <div class="field full">
+        <!-- Premium tiers -->
+        <div class="premium">
 
-        <label>
-          Amount / What you will provide
-        </label>
+          <div class="tier t-title">
+            <input type="radio" id="title" name="tier" value="Title Sponsor|100000" required>
+            <label for="title">
+              <span class="badge">★ Exclusive · Premium</span>
+              <div class="medal">🏆</div>
+              <div class="name">Title Sponsor<small>The event is presented by your brand</small></div>
+              <div class="price">₹1,00,000 <span>/ event</span></div>
+              <ul>
+                <li>Brand name on the main event banner</li>
+                <li>Brand name on every race T-shirt</li>
+                <li>Prominent branding on the main stage</li>
+                <li>Top placement on all promotional material</li>
+                <li>Highest recognition at the event</li>
+              </ul>
+              <div class="pick"></div>
+            </label>
+          </div>
 
-        <input
-          name="amount"
-          type="number"
-          min="0"
-          placeholder="₹ Amount / describe if in-kind"
-        >
+          <div class="tier t-gold">
+            <input type="radio" id="gold" name="tier" value="Gold|50000">
+            <label for="gold">
+              <span class="badge">High Visibility</span>
+              <div class="medal">🥇</div>
+              <div class="name">Gold Sponsor<small>Strong presence across the event</small></div>
+              <div class="price">₹50,000 <span>/ event</span></div>
+              <ul>
+                <li>Logo on race T-shirts</li>
+                <li>Logo on main event banners</li>
+                <li>Recognition at the event</li>
+              </ul>
+              <div class="pick"></div>
+            </label>
+          </div>
 
-      </div>
-
-
-      <div class="field full">
-
-        <label>
-          Message
-        </label>
-
-        <textarea
-          name="message"
-          rows="4"
-          placeholder="Tell us how you would like to support the event..."
-        ></textarea>
-
-      </div>
-
-
-      <div class="field full">
-
-        <label>
-          Payment Proof
-        </label>
-
-        <div class="upload-box">
-
-          <input
-            name="proof"
-            type="file"
-            accept="image/*,application/pdf"
-          >
-
-          <div class="upload-note">
-            Optional • JPG, PNG or PDF • Maximum 5 MB
+          <div class="tier t-silver">
+            <input type="radio" id="silver" name="tier" value="Silver|25000">
+            <label for="silver">
+              <span class="badge">Event Visibility</span>
+              <div class="medal">🥈</div>
+              <div class="name">Silver Sponsor<small>Great value brand presence</small></div>
+              <div class="price">₹25,000 <span>/ event</span></div>
+              <ul>
+                <li>Logo on event banners</li>
+                <li>Logo on promotional materials</li>
+                <li>Recognition at the event</li>
+              </ul>
+              <div class="pick"></div>
+            </label>
           </div>
 
         </div>
 
+        <!-- Category partners -->
+        <div class="sub-head">
+          <div>
+            <h3>Category Partners</h3>
+            <p>Own a category and be the go-to brand runners experience on race day.</p>
+          </div>
+          <span class="tag">₹10,000 each</span>
+        </div>
+
+        <div class="partners">
+
+          <div class="tier">
+            <input type="radio" id="supporter" name="tier" value="Supporter|10000">
+            <label for="supporter" style="--c:var(--red)">
+              <div class="ic">🤝</div><b>Supporter</b>
+              <span>Name on the supporter / thank-you board.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="sports" name="tier" value="Sports Partner|10000">
+            <label for="sports" style="--c:var(--orange)">
+              <div class="ic">🏃</div><b>Sports Partner</b>
+              <span>Sports equipment, training or sports support.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="fitness" name="tier" value="Fitness Partner|10000">
+            <label for="fitness" style="--c:var(--purple)">
+              <div class="ic">💪</div><b>Fitness Partner</b>
+              <span>Fitness, gym or training support.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="radio" name="tier" value="Radio Partner|10000">
+            <label for="radio" style="--c:var(--pink)">
+              <div class="ic">📻</div><b>Radio Partner</b>
+              <span>Radio promotion and media support.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="hydration" name="tier" value="Hydration Partner|10000">
+            <label for="hydration" style="--c:#0aa2c0">
+              <div class="ic">💧</div><b>Hydration Partner</b>
+              <span>Drinking water and hydration support.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="energy" name="tier" value="Energy Partner|10000">
+            <label for="energy" style="--c:#e0a800">
+              <div class="ic">⚡</div><b>Energy Partner</b>
+              <span>Energy drinks, nutrition or refreshments.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="accessory" name="tier" value="Accessory Partner|10000">
+            <label for="accessory" style="--c:var(--blue)">
+              <div class="ic">🎒</div><b>Accessory Partner</b>
+              <span>Caps, bags, accessories or participant kits.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="organic" name="tier" value="Organic Partner|10000">
+            <label for="organic" style="--c:var(--green)">
+              <div class="ic">🌱</div><b>Organic Partner</b>
+              <span>Organic, natural or eco-friendly products.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="ngo" name="tier" value="NGO Partner|10000">
+            <label for="ngo" style="--c:var(--teal)">
+              <div class="ic">🫶</div><b>NGO Partner</b>
+              <span>Social awareness and community support.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="medical" name="tier" value="Medical Partner|10000">
+            <label for="medical" style="--c:#e0313a">
+              <div class="ic">🩺</div><b>Medical Partner</b>
+              <span>Medical team, first aid and emergency support.</span><em>₹10,000</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="supportby" name="tier" value="Support By|0">
+            <label for="supportby" style="--c:#c2185b">
+              <div class="ic">❤️</div><b>Support By</b>
+              <span>Event materials, services, products or other support.</span><em>Custom</em>
+            </label>
+          </div>
+
+          <div class="tier">
+            <input type="radio" id="custom" name="tier" value="Custom / In-kind Partner|0">
+            <label for="custom" style="--c:#5d7391">
+              <div class="ic">🎁</div><b>Custom / In-kind</b>
+              <span>Water, medals, refreshments, equipment, services, etc.</span><em>Custom</em>
+            </label>
+          </div>
+
+        </div>
+
+        <!-- Details -->
+        <div class="details" id="details">
+          <div class="details-head">
+            <div class="ic">✍️</div>
+            <div>
+              <h3>Your details</h3>
+              <p lang="ta">உங்கள் விவரங்களை பதிவு செய்யுங்கள்</p>
+            </div>
+            <span class="selected-pill" id="selPill" hidden></span>
+          </div>
+
+          <div class="details-body">
+            <div class="form-grid">
+
+              <div class="field">
+                <label for="org_name">Organisation / Name <span class="required">*</span></label>
+                <input id="org_name" name="org_name" placeholder="Company / brand / organisation name" autocomplete="organization" required>
+              </div>
+
+              <div class="field">
+                <label for="contact_name">Contact Person <span class="required">*</span></label>
+                <input id="contact_name" name="contact_name" placeholder="Full name" autocomplete="name" required>
+              </div>
+
+              <div class="field">
+                <label for="mobile">Mobile <span class="required">*</span></label>
+                <input id="mobile" name="mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel-national" required>
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="name@company.com" autocomplete="email">
+              </div>
+
+              <div class="field full">
+                <label for="amount">Amount (₹) <span class="ta">— leave blank to use the package amount</span></label>
+                <input id="amount" name="amount" type="number" min="0" placeholder="₹ Amount">
+              </div>
+
+              <div class="field full">
+                <label for="message">Message / In-kind details</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us how you would like to support the event, or what you will provide in kind..."></textarea>
+              </div>
+
+              <div class="field full">
+                <label for="proof">Payment Proof <span class="ta">(optional)</span></label>
+                <div class="upload-box">
+                  <input id="proof" name="proof" type="file" accept="image/*,application/pdf">
+                  <div class="upload-note">JPG, PNG or PDF · Maximum 5 MB</div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="payment-note">
+              <div class="ic">💳</div>
+              <div>
+                <strong>Payment information</strong>
+                <p>
+                  Haven't paid yet? No problem — submit this request first. Our team will contact you
+                  to confirm the package and share the payment details.
+                </p>
+                <p lang="ta">பணம் செலுத்தவில்லை என்றாலும் இந்த படிவத்தை சமர்ப்பிக்கலாம். எங்கள் குழு உங்களை தொடர்புகொள்ளும்.</p>
+              </div>
+            </div>
+
+            <div id="err" class="err" role="alert"></div>
+
+            <button class="submit-btn" id="go" type="submit">🤝 Send Sponsorship Request</button>
+
+            <p class="submit-note">
+              By submitting this form, our event team may contact you regarding sponsorship confirmation.
+            </p>
+          </div>
+        </div>
+
+      </form>
+
+      <!-- SUCCESS -->
+      <div id="done" class="success" hidden>
+        <div class="success-icon">✓</div>
+        <h2>Thank you for partnering with us! 🎉</h2>
+        <p>Your sponsorship request has been received. Our team will contact you within 24 hours.</p>
+        <p lang="ta">உங்கள் sponsorship request வெற்றிகரமாக பதிவு செய்யப்பட்டுள்ளது. எங்கள் குழு 24 மணி நேரத்திற்குள் உங்களை தொடர்புகொள்ளும்.</p>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="contact-band" id="contact">
+        <div>
+          <h3>Want a custom partnership?</h3>
+          <p>
+            Looking for exclusive category rights, co-branding or an employee run for your team?
+            Call us — we'll build a package around your brand goals.
+          </p>
+          <p lang="ta">தனிப்பயன் sponsorship-க்கு எங்களை அழைக்கவும்.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="call" href="tel:+919384280149"><span class="ic">📞</span><span><small>Event team</small>93842 80149</span></a>
+          <a class="call" href="tel:+918122228155"><span class="ic">📞</span><span><small>Event team</small>81222 28155</span></a>
+        </div>
       </div>
 
     </div>
-
-
-    <!-- =========================
-         PAYMENT NOTE
-    ========================= -->
-
-    <div class="payment-note">
-
-      <strong>💳 Payment information</strong>
-
-      <p>
-        Sponsorship payment can be completed through the
-        event payment details. If you have not made the payment yet,
-        you can submit this request first. Our team will contact you
-        and confirm the payment process.
-      </p>
-
-    </div>
-
-
-    <!-- ERROR -->
-
-    <div
-      id="err"
-      class="err"
-      role="alert"
-    ></div>
-
-
-    <!-- BUTTON -->
-
-    <button
-      class="submit-btn"
-      id="go"
-      type="submit"
-    >
-      🤝 Send Sponsorship Request
-    </button>
-
-    <p class="submit-note">
-      By submitting this form, our event team may contact you
-      regarding sponsorship confirmation.
-    </p>
-
-  </form>
-
-
-  <!-- =========================
-       SUCCESS
-  ========================= -->
-
-  <section
-    id="done"
-    class="success"
-    hidden
-  >
-
-    <div class="success-icon">
-      ✓
-    </div>
-
-    <h2>
-      Thank You! 🎉
-    </h2>
-
-    <p>
-      உங்கள் sponsorship request வெற்றிகரமாக பதிவு செய்யப்பட்டுள்ளது.
-      எங்கள் குழு 24 மணி நேரத்திற்குள் உங்களை தொடர்புகொள்ளும்.
-    </p>
-
-    <a
-      class="contact"
-      href="tel:9384280149"
-    >
-      📞 Contact Event Team
-    </a>
-
-    <p>
-      9384280149 &nbsp; | &nbsp; 8122228155
-    </p>
-
   </section>
 
 </main>
 
-
-<!-- =========================
-     FOOTER
-========================= -->
-
+<!-- ============ FOOTER ============ -->
 <footer class="footer">
-
+  <img src="img/logo-256.png" width="72" height="72" alt="" loading="lazy">
   <strong>CHENNAI MARATHON FRIENDS</strong>
-
-  <p>
-    போதை விழிப்புணர்வு மாரத்தான் - 2026
-  </p>
-
-  <p>
-    Run for a Better Tomorrow
-  </p>
-
+  <p>Anti-Drug Awareness Marathon 2026 · <span lang="ta">போதை விழிப்புணர்வு மாரத்தான் - 2026</span></p>
+  <p>Run for a Better Tomorrow · <a href="index.html">Register as a runner</a></p>
 </footer>
-
-
-<!-- =========================
-     APP.JS
-========================= -->
 
 <script src="app.js"></script>
 
-
 <script>
-
 const f = document.getElementById("f");
 const err = document.getElementById("err");
 const go = document.getElementById("go");
+const pill = document.getElementById("selPill");
+const BTN_TEXT = "🤝 Send Sponsorship Request";
+
+/* Show the chosen package in the details header */
+f.addEventListener("change", e => {
+  if (e.target.name !== "tier") return;
+  const [name, amt] = e.target.value.split("|");
+  const n = Number(amt);
+  pill.textContent = "Selected: " + name + (n ? " · ₹" + n.toLocaleString("en-IN") : "");
+  pill.hidden = false;
+  err.textContent = "";
+});
 
 f.addEventListener("submit", async e => {
-
   e.preventDefault();
-
   err.textContent = "";
+
+  if (!f.querySelector('input[name="tier"]:checked')) {
+    err.textContent = "Please select a sponsorship package above.";
+    document.getElementById("packages").scrollIntoView({ behavior: "smooth" });
+    return;
+  }
 
   if (!f.checkValidity()) {
     f.reportValidity();
@@ -1632,100 +954,47 @@ f.addEventListener("submit", async e => {
   go.textContent = "Sending request...";
 
   try {
-
     const d = new FormData(f);
+    const [tier, defaultAmount] = d.get("tier").split("|");
 
-    const selectedTier = d.get("tier");
-
-    if (!selectedTier) {
-      throw new Error("Please select a sponsorship category");
-    }
-
-    const [tier, defaultAmount] = selectedTier.split("|");
-
-    /* Upload proof only when user selected a file */
-
+    /* Upload proof only when a file is selected */
     let proof = null;
-
     const proofFile = d.get("proof");
-
     if (proofFile && proofFile.size > 0) {
       proof = await uploadFile(proofFile, "sponsors");
     }
 
-    /* Amount entered by user overrides package default */
-
+    /* Amount entered overrides the package default */
     const amount = d.get("amount")
       ? Number(d.get("amount"))
       : Number(defaultAmount) || 0;
 
-
-    /* Insert sponsor */
-
-    const { error } = await sb
-      .from("sponsors")
-      .insert({
-
-        org_name: d.get("org_name").trim(),
-
-        contact_name: d.get("contact_name").trim(),
-
-        mobile: d.get("mobile").trim(),
-
-        email: d.get("email")
-          ? d.get("email").trim()
-          : null,
-
-        tier: tier,
-
-        amount: amount,
-
-        message: d.get("message")
-          ? d.get("message").trim()
-          : null,
-
-        proof_url: proof,
-
-        status: "new"
-
-      });
-
-
-    if (error) {
-      throw error;
-    }
-
-
-    /* SUCCESS */
-
-    f.hidden = true;
-
-    document.getElementById("done").hidden = false;
-
-    window.scrollTo({
-      top:0,
-      behavior:"smooth"
+    const { error } = await sb.from("sponsors").insert({
+      org_name: d.get("org_name").trim(),
+      contact_name: d.get("contact_name").trim(),
+      mobile: d.get("mobile").trim(),
+      email: d.get("email") ? d.get("email").trim() : null,
+      tier: tier,
+      amount: amount,
+      message: d.get("message") ? d.get("message").trim() : null,
+      proof_url: proof,
+      status: "new"
     });
 
+    if (error) throw error;
+
+    f.hidden = true;
+    const done = document.getElementById("done");
+    done.hidden = false;
+    done.scrollIntoView({ behavior: "smooth", block: "center" });
 
   } catch (x) {
-
     console.error(x);
-
-    err.textContent =
-      "Could not send: " +
-      (x.message || x);
-
-
+    err.textContent = "Could not send: " + (x.message || x);
     go.disabled = false;
-
-    go.textContent =
-      "🤝 Send Sponsorship Request";
-
+    go.textContent = BTN_TEXT;
   }
-
 });
-
 </script>
 
 </body>
