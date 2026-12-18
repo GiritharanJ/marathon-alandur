@@ -6,28 +6,64 @@
 <link rel="stylesheet" href="style.css">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <style>
-.wrap{max-width:1100px;margin:0 auto;padding:14px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
-.stat{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:10px;padding:10px 14px}
-.stat b{display:block;font-size:26px}.stat.g{border-left-color:var(--green)}.stat.r{border-left-color:var(--red)}.stat.y{border-left-color:#e0b800}.stat.p{border-left-color:var(--purple)}
-.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.bar input,.bar select{width:auto;flex:1;min-width:140px}
-.tabs button,.sm{padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer}
+.wrap{max-width:1500px;margin:0 auto;padding:12px 12px 40px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.head{flex-wrap:nowrap;justify-content:space-between;align-items:center}.head h2{margin:0;font-size:20px;line-height:1.25}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.stat{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:10px;padding:8px 10px;font-size:14px;min-width:0}
+.stat b{display:block;font-size:22px;line-height:1.3;overflow-wrap:anywhere}.stat.g{border-left-color:var(--green)}.stat.r{border-left-color:var(--red)}.stat.y{border-left-color:#e0b800}.stat.p{border-left-color:var(--purple)}
+.filters input{flex:1 1 100%}.filters select{flex:1 1 0;min-width:0;width:auto}
+.tabs button,.sm{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;white-space:nowrap}
+.tabs button{flex:1 1 auto}
 .tabs button.on{background:var(--ink);color:var(--paper)}
-.tw{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:12px}
-table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
-.tag{padding:2px 9px;border-radius:99px;color:#fff;font-size:12px}.pending,.new{background:#c98a00}.confirmed{background:var(--green)}.rejected,.declined{background:var(--red)}.contacted{background:var(--blue)}
-.sm{padding:4px 10px;font-size:13px}
-#login{max-width:340px;margin:80px auto}
+.sm{font-size:14px}.sm.yes{border-color:var(--green)}.sm.no{border-color:var(--red)}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;color:#fff;font-size:12px;white-space:nowrap}.pending,.new{background:#946500}.confirmed{background:var(--green)}.rejected,.declined{background:var(--red)}.contacted{background:var(--blue)}
+td a{color:var(--blue)}
+@media(prefers-color-scheme:dark){td a{color:#8ab8ff}}
+#login{max-width:340px;margin:clamp(24px,12vh,80px) auto}
+@media(max-width:380px){#login{margin-left:12px;margin-right:12px}}
+/* Phone + tablet: every record is a card */
+@media(max-width:1199.98px){
+  table,tbody{display:block}thead{display:none}
+  tbody{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+  tr{display:flex;flex-wrap:wrap;align-content:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  td{order:3;flex:0 0 100%;display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
+  td::before{content:attr(data-l);font-size:13px;opacity:.75}
+  td .sm{justify-self:start}
+  td a{display:flex;align-items:center;min-height:44px}
+  td.name{order:1;flex:1 1 0;min-width:0;display:block;border:0;padding:0 8px 8px 0;font-size:18px;font-weight:800;line-height:1.3}
+  td.status{order:2;flex:0 0 auto;display:block;border:0;padding:0 0 8px}
+  td.act{order:4;display:flex;gap:8px;margin-top:auto;padding:10px 0 0}td.act .sm{flex:1}
+  td.name::before,td.status::before,td.act::before,td.empty::before{content:none}
+  td.empty{display:block;border:0;text-align:center}
+}
+@media(min-width:600px){
+  .wrap{padding:18px 20px 40px}.head h2{font-size:24px}
+  .stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.stat{padding:10px 14px}.stat b{font-size:24px}
+  .filters input{flex:2 1 0;min-width:0}
+  .tabs button{flex:0 0 auto}.tabs #csv{margin-left:auto}
+}
+@media(min-width:700px) and (max-width:1199.98px){tbody{grid-template-columns:repeat(2,minmax(0,1fr))}td.empty{grid-column:1/-1}tr:has(.empty){grid-column:1/-1}}
+/* Desktop: full table */
+@media(min-width:1200px){
+  .tw{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+  table{border-collapse:collapse;width:100%;font-size:14px}
+  th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:var(--sky)}
+  td.name,td.long{white-space:normal;overflow-wrap:anywhere;min-width:110px;max-width:260px}
+  td .sm{min-height:34px;padding:4px 10px;font-size:13px}
+}
+@media(min-width:1400px){.stats{grid-template-columns:repeat(8,minmax(0,1fr))}}
 </style></head><body>
 <div id="login" class="card"><h2>Admin login</h2>
 <label>Email<input id="em" type="email" autocomplete="username"></label>
 <label>Password<input id="pw" type="password" autocomplete="current-password"></label>
 <div id="lerr" class="err"></div><button class="btn" id="lb">Log in</button></div>
 <div id="app" class="wrap" hidden>
-<div class="bar" style="justify-content:space-between;align-items:center"><h2 style="margin:0">Marathon 2026 dashboard</h2><button class="sm" id="out">Log out</button></div>
+<div class="bar head"><h2>Marathon 2026 dashboard</h2><button class="sm" id="out">Log out</button></div>
 <div class="stats" id="stats"></div>
-<div class="tabs bar"><button id="t1" class="on">Runners</button><button id="t2">Sponsors</button><button class="sm" id="csv" style="margin-left:auto">Export CSV</button></div>
-<div class="bar"><input id="q" placeholder="Search name, mobile, area, reg no"><select id="st"><option value="">All status</option></select><select id="ag"><option value="">All age groups</option><option>6-13</option><option>13-17</option><option>18-40</option><option>40+</option></select></div>
+<div class="tabs bar"><button id="t1" class="on">Runners</button><button id="t2">Sponsors</button><button class="sm" id="csv">Export CSV</button></div>
+<div class="bar filters"><input id="q" type="search" aria-label="Search" placeholder="Search name, mobile, area, reg no"><select id="st" aria-label="Status"><option value="">All status</option></select><select id="ag" aria-label="Age group"><option value="">All age groups</option><option>6-13</option><option>13-17</option><option>18-40</option><option>40+</option></select></div>
 <div class="tw"><table><thead id="th"></thead><tbody id="tb"></tbody></table></div></div>
 <script src="app.js"></script>
 <script>
@@ -62,10 +98,10 @@ function rows(){const q=$("q").value.toLowerCase(),st=$("st").value,ag=$("ag").v
 function render(){
   const R=rows();
   if(tab==="reg"){$("th").innerHTML="<tr><th>Reg No</th><th>Name</th><th>Age</th><th>Gender</th><th>Mobile</th><th>Area</th><th>T-shirt</th><th>Health</th><th>Proof</th><th>Status</th><th>Action</th></tr>";
-   $("tb").innerHTML=R.map(r=>`<tr><td>${r.registration_no||"-"}</td><td>${esc(r.full_name)}</td><td>${r.age_group}</td><td>${r.gender}</td><td><a href="https://wa.me/91${r.whatsapp||r.phone}" target="_blank">${r.phone}</a></td><td>${esc(r.address)}</td><td>${r.tshirt_size}</td><td>${esc(r.health_info)}</td><td><button class="sm" onclick="open_('${r.payment_screenshot}')">View</button></td><td><span class="tag ${r.registration_status.toLowerCase()}">${r.registration_status}</span></td><td><button class="sm" onclick="setS('registrations','${r.id}','Confirmed')">Confirm</button> <button class="sm" onclick="setS('registrations','${r.id}','Rejected')">Reject</button></td></tr>`).join("")}
+   $("tb").innerHTML=R.map(r=>`<tr><td data-l="Reg No">${r.registration_no||"-"}</td><td data-l="Name" class="name">${esc(r.full_name)}</td><td data-l="Age">${r.age_group}</td><td data-l="Gender">${r.gender}</td><td data-l="Mobile"><a href="https://wa.me/91${r.whatsapp||r.phone}" target="_blank">${r.phone}</a></td><td data-l="Area" class="long">${esc(r.address)}</td><td data-l="T-shirt">${r.tshirt_size}</td><td data-l="Health" class="long">${esc(r.health_info)||"-"}</td><td data-l="Proof"><button class="sm" onclick="open_('${r.payment_screenshot}')">View</button></td><td data-l="Status" class="status"><span class="tag ${r.registration_status.toLowerCase()}">${r.registration_status}</span></td><td data-l="Action" class="act"><button class="sm yes" onclick="setS('registrations','${r.id}','Confirmed')">Confirm</button> <button class="sm no" onclick="setS('registrations','${r.id}','Rejected')">Reject</button></td></tr>`).join("")}
   else{$("th").innerHTML="<tr><th>Organisation</th><th>Contact</th><th>Mobile</th><th>Tier</th><th>Amount</th><th>Message</th><th>Proof</th><th>Status</th><th>Action</th></tr>";
-   $("tb").innerHTML=R.map(r=>`<tr><td>${esc(r.org_name)}</td><td>${esc(r.contact_name)}</td><td>${r.mobile}</td><td>${r.tier}</td><td>${money(r.amount)}</td><td>${esc(r.message)}</td><td>${r.proof_url?`<button class="sm" onclick="open_('${r.proof_url}')">View</button>`:"-"}</td><td><span class="tag ${r.status}">${r.status}</span></td><td><button class="sm" onclick="setS('sponsors','${r.id}','contacted')">Contacted</button> <button class="sm" onclick="setS('sponsors','${r.id}','confirmed')">Confirm</button></td></tr>`).join("")}
-  if(!R.length)$("tb").innerHTML='<tr><td colspan="11">Nothing here yet.</td></tr>'}
+   $("tb").innerHTML=R.map(r=>`<tr><td data-l="Organisation" class="name">${esc(r.org_name)}</td><td data-l="Contact" class="long">${esc(r.contact_name)}</td><td data-l="Mobile">${r.mobile}</td><td data-l="Tier">${r.tier}</td><td data-l="Amount">${money(r.amount)}</td><td data-l="Message" class="long">${esc(r.message)||"-"}</td><td data-l="Proof">${r.proof_url?`<button class="sm" onclick="open_('${r.proof_url}')">View</button>`:"-"}</td><td data-l="Status" class="status"><span class="tag ${r.status}">${r.status}</span></td><td data-l="Action" class="act"><button class="sm" onclick="setS('sponsors','${r.id}','contacted')">Contacted</button> <button class="sm yes" onclick="setS('sponsors','${r.id}','confirmed')">Confirm</button></td></tr>`).join("")}
+  if(!R.length)$("tb").innerHTML='<tr><td class="empty" colspan="11">Nothing here yet.</td></tr>'}
 async function setS(t, id, s) {
 
   /* Only registrations need WhatsApp notification */
