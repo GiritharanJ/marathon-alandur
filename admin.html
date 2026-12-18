@@ -70,9 +70,13 @@ td a{color:var(--blue)}
 const $=id=>document.getElementById(id);let tab="reg",regs=[],spns=[];
 const money=n=>"₹"+Number(n||0).toLocaleString("en-IN");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const digits=s=>{const d=String(s??"").replace(/\D/g,"");return d.length===10?"91"+d:d};
 async function signed(url){ // bucket is read via admin session
-  const p=url.split("/uploads/")[1];const {data}=await sb.storage.from("uploads").createSignedUrl(p,3600);return data?.signedUrl||url}
-async function open_(u){window.open(await signed(u),"_blank")}
+  const p=String(url).split("/uploads/")[1];if(!p)return null;const {data}=await sb.storage.from("uploads").createSignedUrl(p,3600);return data?.signedUrl||null}
+async function open_(u){const l=await signed(u);if(l)window.open(l,"_blank");else alert("Could not open this screenshot.")}
+// Submitted values are only ever read from data attributes, never placed inside script
+$("tb").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.proof)open_(b.dataset.proof);else if(b.dataset.s)setS(b.dataset.t,b.dataset.id,b.dataset.s)});
 async function boot(){
   const {data:{session}}=await sb.auth.getSession();
   $("login").hidden=!!session;$("app").hidden=!session;if(session)load()}
@@ -98,9 +102,9 @@ function rows(){const q=$("q").value.toLowerCase(),st=$("st").value,ag=$("ag").v
 function render(){
   const R=rows();
   if(tab==="reg"){$("th").innerHTML="<tr><th>Reg No</th><th>Name</th><th>Age</th><th>Gender</th><th>Mobile</th><th>Area</th><th>T-shirt</th><th>Health</th><th>Proof</th><th>Status</th><th>Action</th></tr>";
-   $("tb").innerHTML=R.map(r=>`<tr><td data-l="Reg No">${r.registration_no||"-"}</td><td data-l="Name" class="name">${esc(r.full_name)}</td><td data-l="Age">${r.age_group}</td><td data-l="Gender">${r.gender}</td><td data-l="Mobile"><a href="https://wa.me/91${r.whatsapp||r.phone}" target="_blank">${r.phone}</a></td><td data-l="Area" class="long">${esc(r.address)}</td><td data-l="T-shirt">${r.tshirt_size}</td><td data-l="Health" class="long">${esc(r.health_info)||"-"}</td><td data-l="Proof"><button class="sm" onclick="open_('${r.payment_screenshot}')">View</button></td><td data-l="Status" class="status"><span class="tag ${r.registration_status.toLowerCase()}">${r.registration_status}</span></td><td data-l="Action" class="act"><button class="sm yes" onclick="setS('registrations','${r.id}','Confirmed')">Confirm</button> <button class="sm no" onclick="setS('registrations','${r.id}','Rejected')">Reject</button></td></tr>`).join("")}
+   $("tb").innerHTML=R.map(r=>`<tr><td data-l="Reg No">${esc(r.registration_no)||"-"}</td><td data-l="Name" class="name">${esc(r.full_name)}</td><td data-l="Age">${esc(r.age_group)}</td><td data-l="Gender">${esc(r.gender)}</td><td data-l="Mobile"><a href="https://wa.me/${digits(r.whatsapp||r.phone)}" target="_blank" rel="noopener">${esc(r.phone)}</a></td><td data-l="Area" class="long">${esc(r.address)}</td><td data-l="T-shirt">${esc(r.tshirt_size)}</td><td data-l="Health" class="long">${esc(r.health_info)||"-"}</td><td data-l="Proof"><button class="sm" data-proof="${esc(r.payment_screenshot)}">View</button></td><td data-l="Status" class="status"><span class="tag ${esc(r.registration_status).toLowerCase()}">${esc(r.registration_status)}</span></td><td data-l="Action" class="act"><button class="sm yes" data-t="registrations" data-id="${esc(r.id)}" data-s="Confirmed">Confirm</button> <button class="sm no" data-t="registrations" data-id="${esc(r.id)}" data-s="Rejected">Reject</button></td></tr>`).join("")}
   else{$("th").innerHTML="<tr><th>Organisation</th><th>Contact</th><th>Mobile</th><th>Tier</th><th>Amount</th><th>Message</th><th>Proof</th><th>Status</th><th>Action</th></tr>";
-   $("tb").innerHTML=R.map(r=>`<tr><td data-l="Organisation" class="name">${esc(r.org_name)}</td><td data-l="Contact" class="long">${esc(r.contact_name)}</td><td data-l="Mobile">${r.mobile}</td><td data-l="Tier">${r.tier}</td><td data-l="Amount">${money(r.amount)}</td><td data-l="Message" class="long">${esc(r.message)||"-"}</td><td data-l="Proof">${r.proof_url?`<button class="sm" onclick="open_('${r.proof_url}')">View</button>`:"-"}</td><td data-l="Status" class="status"><span class="tag ${r.status}">${r.status}</span></td><td data-l="Action" class="act"><button class="sm" onclick="setS('sponsors','${r.id}','contacted')">Contacted</button> <button class="sm yes" onclick="setS('sponsors','${r.id}','confirmed')">Confirm</button></td></tr>`).join("")}
+   $("tb").innerHTML=R.map(r=>`<tr><td data-l="Organisation" class="name">${esc(r.org_name)}</td><td data-l="Contact" class="long">${esc(r.contact_name)}</td><td data-l="Mobile">${esc(r.mobile)}</td><td data-l="Tier">${esc(r.tier)}</td><td data-l="Amount">${money(r.amount)}</td><td data-l="Message" class="long">${esc(r.message)||"-"}</td><td data-l="Proof">${r.proof_url?`<button class="sm" data-proof="${esc(r.proof_url)}">View</button>`:"-"}</td><td data-l="Status" class="status"><span class="tag ${esc(r.status)}">${esc(r.status)}</span></td><td data-l="Action" class="act"><button class="sm" data-t="sponsors" data-id="${esc(r.id)}" data-s="contacted">Contacted</button> <button class="sm yes" data-t="sponsors" data-id="${esc(r.id)}" data-s="confirmed">Confirm</button></td></tr>`).join("")}
   if(!R.length)$("tb").innerHTML='<tr><td class="empty" colspan="11">Nothing here yet.</td></tr>'}
 async function setS(t, id, s) {
 
